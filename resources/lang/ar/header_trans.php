@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'search' => 'بحث',
+    'notifications' => 'الاشعارات',
+    'notification_count' => '05',
+    'new_registered_user' => 'مستخدم جديد مسجل',
+    'new_invoice_received' => 'فاتورة جديدة واردة',
+    'server_error_report' => 'تقرير خطأ في الخادم',
+    'database_report' => 'تقرير قاعدة البيانات',
+    'order_confirmation' => 'تأكيد الطلب',
+    'just_now' => 'الآن',
+    'minutes_ago' => '22 دقيقة',
+    'hours_ago' => '7 ساعات',
+    'days_ago' => '1 يوم',
+    'two_days_ago' => '2 يوم',
+    'quick_links' => 'روابط سريعة',
+    'new_task' => 'مهمة جديدة',
+    'assign_task' => 'تعيين مهمة',
+    'add_orders' => 'اضافة طلب',
+    'new_orders' => 'طلبات جديدة',
+    'activity' => 'النشاط',
+    'messages' => 'الرسائل',
+    'profile' => 'الملف الشخصي',
+    'projects' => 'المشاريع',
+    'settings' => 'الإعدادات',
+    'logout' => 'تسجيل الخروج',
+];

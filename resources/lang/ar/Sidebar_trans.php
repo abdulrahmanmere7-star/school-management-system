@@ -1,0 +1,33 @@
+<?php
+
+return [
+
+    'Notifications' => 'الاشعارات',
+    'Logoff' => 'تسجيل خروج',
+    'children' => 'الابناء',
+    'attendance_report' => 'تقرير الحضور والغياب',
+    'financial_report' => 'تقرير المالية',
+    'exam_results' => 'نتائج الامتحانات',
+    'profile' => 'الملف الشخصي',
+    'sections' => 'الاقسام',
+    'students' => 'الطلاب',
+    'exams' => 'الامتحانات',
+    'quizzes_list' => 'قائمة الاختبارات',
+    'questions_list' => 'قائمة الاسئلة',
+    'library' => 'المكتبة',
+    'books_list' => 'قائمة الكتب',
+    'online_classes' => 'حصص اونلاين مع زوم',
+    'reports' => 'التقارير',
+    'exam_report' => 'تقرير الامتحانات',
+    'school_fees' => 'الرسوم الدراسية',
+    'fee_invoices' => 'الفواتير',
+    'receipt_vouchers' => 'سندات القبض',
+    'processing_fee_exclusion' => 'استبعاد رسوم',
+    'payment_vouchers' => 'سندات الصرف',
+    'subjects' => 'المواد الدراسية',
+    'subjects_list' => 'قائمة المواد',
+    'zoom_online_classes' => 'حصص اونلاين مع زوم',
+    'font_awesome' => 'فونت أوسم',
+    'themify_icons' => 'رموز Themify',
+    'weather_icons' => 'رموز الطقس',
+];

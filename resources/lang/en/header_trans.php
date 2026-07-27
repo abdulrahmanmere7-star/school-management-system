@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'search' => 'Search',
+    'notifications' => 'Notifications',
+    'notification_count' => '05',
+    'new_registered_user' => 'New registered user',
+    'new_invoice_received' => 'New invoice received',
+    'server_error_report' => 'Server error report',
+    'database_report' => 'Database report',
+    'order_confirmation' => 'Order confirmation',
+    'just_now' => 'Just now',
+    'minutes_ago' => '22 mins',
+    'hours_ago' => '7 hrs',
+    'days_ago' => '1 days',
+    'two_days_ago' => '2 days',
+    'quick_links' => 'Quick Links',
+    'new_task' => 'New Task',
+    'assign_task' => 'Assign Task',
+    'add_orders' => 'Add Orders',
+    'new_orders' => 'New Orders',
+    'activity' => 'Activity',
+    'messages' => 'Messages',
+    'profile' => 'Profile',
+    'projects' => 'Projects',
+    'settings' => 'Settings',
+    'logout' => 'Logout',
+];

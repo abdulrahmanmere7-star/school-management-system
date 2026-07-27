@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'title_page' => 'حصص اونلاين',
+    'add_online_class' => 'اضافة حصة اونلاين جديدة',
+    'add_offline_class' => 'اضافة حصة اوفلاين جديدة',
+    'add_offline_session' => 'اضافة حصة جديدة اوفلاين',
+    'meeting_number' => 'رقم الاجتماع',
+    'class_title' => 'عنوان الحصة',
+    'topic' => 'عنوان الحصة',
+    'start_date_time' => 'تاريخ ووقت الحصة',
+    'date_time' => 'تاريخ ووقت الحصة',
+    'duration' => 'مدة الحصة بالدقائق',
+    'duration_minutes' => 'مدة الحصة بالدقائق',
+    'meeting_password' => 'كلمة مرور الاجتماع',
+    'start_url' => 'لينك البدء',
+    'join_url' => 'لينك الدخول للطلاب',
+    'join_now' => 'انضم الآن',
+    'grade' => 'المرحلة',
+    'classroom' => 'الصف',
+    'section' => 'القسم',
+    'teacher' => 'المعلم',
+    'operations' => 'العمليات',
+    'delete' => 'حذف',
+    'confirm_delete' => 'هل أنت متأكد من حذف هذه الحصة؟',
+    'close' => 'اغلاق',
+    'save' => 'حفظ البيانات',
+];

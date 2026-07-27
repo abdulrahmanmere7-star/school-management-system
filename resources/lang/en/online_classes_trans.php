@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'title_page' => 'Online classes',
+    'add_online_class' => 'Add new online class',
+    'add_offline_class' => 'Add new offline class',
+    'add_offline_session' => 'Add new offline session',
+    'meeting_number' => 'Meeting number',
+    'class_title' => 'Class topic',
+    'topic' => 'Class topic',
+    'start_date_time' => 'Start date and time',
+    'date_time' => 'Start date and time',
+    'duration' => 'Duration (minutes)',
+    'duration_minutes' => 'Duration (minutes)',
+    'meeting_password' => 'Meeting password',
+    'start_url' => 'Start URL',
+    'join_url' => 'Student join URL',
+    'join_now' => 'Join now',
+    'grade' => 'Grade',
+    'classroom' => 'Classroom',
+    'section' => 'Section',
+    'teacher' => 'Teacher',
+    'operations' => 'Operations',
+    'delete' => 'Delete',
+    'confirm_delete' => 'Are you sure you want to delete this class?',
+    'close' => 'Close',
+    'save' => 'Save data',
+];

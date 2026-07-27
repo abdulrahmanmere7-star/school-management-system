@@ -1,0 +1,33 @@
+<?php
+
+return [
+
+    'Notifications' => 'Notifications',
+    'Logoff' => 'Logoff',
+    'children' => 'Children',
+    'attendance_report' => 'Attendance report',
+    'financial_report' => 'Financial report',
+    'exam_results' => 'Exam results',
+    'profile' => 'Profile',
+    'sections' => 'Sections',
+    'students' => 'Students',
+    'exams' => 'Exams',
+    'quizzes_list' => 'Quizzes list',
+    'questions_list' => 'Questions list',
+    'library' => 'Library',
+    'books_list' => 'Books list',
+    'online_classes' => 'Online classes with Zoom',
+    'reports' => 'Reports',
+    'exam_report' => 'Exam report',
+    'school_fees' => 'School fees',
+    'fee_invoices' => 'Invoices',
+    'receipt_vouchers' => 'Receipt vouchers',
+    'processing_fee_exclusion' => 'Processing fee exclusion',
+    'payment_vouchers' => 'Payment vouchers',
+    'subjects' => 'Subjects',
+    'subjects_list' => 'Subjects list',
+    'zoom_online_classes' => 'Zoom online classes',
+    'font_awesome' => 'Font Awesome',
+    'themify_icons' => 'Themify icons',
+    'weather_icons' => 'Weather icons',
+];
